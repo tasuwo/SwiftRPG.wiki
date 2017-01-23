@@ -1,0 +1,1 @@
+You should edit map by [Tiled Map Editor](http://www.mapeditor.org/).
