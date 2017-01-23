@@ -12,4 +12,5 @@ There are no specific reason why using swift and spritekit.
 In this project, I want to develop minimal functions for RPG and publish document about architecture.
 The document helps you to extend this project as you like.
 
+But I'm a beginner for game programming, so the architecture may not be optimal.
 If you have issue or opinion to this project, please tell me.
